@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude__schedule_workout",
+      "mcp__Claude__schedule_workouts",
+      "mcp__Claude__schedule_week",
+      "mcp__Claude__unschedule_workout",
+      "mcp__Claude__unschedule_workouts",
+      "mcp__Claude__reschedule_workout"
+    ]
+  }
+}
